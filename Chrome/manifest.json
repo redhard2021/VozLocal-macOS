@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "VozLocal · Reuniones",
-  "version": "8.0.0",
-  "description": "Detecta llamadas web para controlar VozLocal 8 en Windows.",
+  "version": "8.3.0",
+  "description": "Detecta llamadas web para controlar VozLocal 8 en macOS.",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjst09T5lo0JPveOoaQxKnHGBsuIWQKstZj9dLq5zVmFiasjv3e4jgBeVXqdpWF8NF88bg5xY0r76nXiWk3y9PHLtxB0smi0Mc5QMangbsESK/k7esLQn7RQ6x1tQ6O+tqS02uoJDTKTBHgYXiUNNvl8L7G3FTZ+Rrk5KBcJiOnZdO5yDJN34lf9Bxn4mJSvRLnyg9gG8NpE9qQf4C9yG6rT0l67DZFeiYJwmUOqohTRl8URa/B0muwUglh3/93xXtR8fuWwbQqS6VfW23TFkL0OyeX9qdhkFEjZ1ww099xXWvSUWKHfit9fJLi93QOoGWx2lvlSRlxZJmD9h4FET5QIDAQAB",
   "permissions": [
     "nativeMessaging",
@@ -37,3 +37,4 @@
     }
   ]
 }
+

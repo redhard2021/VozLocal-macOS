@@ -4,8 +4,8 @@ import UniformTypeIdentifiers
 
 @MainActor final class Model:ObservableObject {
     let prefs=UserDefaults.standard
-    @Published var phase=0,seconds=0,levels=[0.0,0.0],detail="Listo para grabar",expanded=false
-    @Published var mic="",output="",language="es",high=false,keep=false,terms="",pinned=false,hiddenStart=false,opacity=1.0,integrated=true
+    @Published var phase=0; @Published var seconds=0; @Published var levels=[0.0,0.0]; @Published var detail="Listo para grabar"; @Published var expanded=false
+    @Published var mic=""; @Published var output=""; @Published var language="es"; @Published var high=false; @Published var keep=false; @Published var terms=""; @Published var pinned=false; @Published var hiddenStart=false; @Published var opacity=1.0; @Published var integrated=true
     @Published var inputs=[String:String](),outputs=[String]()
     @Published var login=SMAppService.mainApp.status == .enabled
     var recorder:Recorder?,folder:URL?,last:URL?,owner:String?,automatic=false,endAfterStart=false
@@ -131,3 +131,4 @@ import UniformTypeIdentifiers
         }
     }
 }
+

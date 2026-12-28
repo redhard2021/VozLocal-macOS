@@ -1,17 +1,30 @@
 name: VozLocal
-on: [workflow_dispatch]
+on: [workflow_dispatch, push]
 permissions:
   contents: read
 jobs:
   mac:
-    runs-on: macos-15
-    timeout-minutes: 28
+    runs-on: macos-15-intel
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/cache@v4
+      - uses: actions/checkout@v5
+      - uses: actions/cache/restore@v5
+        id: cache
         with:
           path: deps
-          key: voz-183-universal-04
+          key: voz-183-intel-05
       - run: bash deps.sh
-
-
+      - uses: actions/cache/save@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          path: deps
+          key: voz-183-intel-05
+      - run: bash build.sh
+      - uses: actions/upload-artifact@v6
+        with:
+          name: VozLocal-macOS
+          path: |
+            *.dmg
+            *.sha256
+          compression-level: 0
+          retention-days: 7

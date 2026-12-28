@@ -101,7 +101,8 @@ if CommandLine.arguments.contains("--smoke"){
     exit(0)
 }
 let application=NSApplication.shared
-let delegate=App()
+let delegate=MainActor.assumeIsolated { App() }
 application.delegate=delegate
 application.setActivationPolicy(.accessory)
 application.run()
+

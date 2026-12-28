@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>VozLocal</string>
+<key>CFBundleDisplayName</key><string>VozLocal</string>
+<key>CFBundleExecutable</key><string>VozLocal</string>
+<key>CFBundleIdentifier</key><string>ar.vozlocal.app</string>
+<key>CFBundleVersion</key><string>83</string>
+<key>CFBundleShortVersionString</key><string>8.3</string>
+<key>CFBundleIconFile</key><string>VozLocal</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSUIElement</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>VozLocal graba tu voz para crear una pista local de la reunión.</string>
+<key>NSScreenCaptureUsageDescription</key><string>VozLocal necesita el audio del sistema para transcribir a los demás participantes. No guarda video.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Transcribir el audio de la reunión en esta Mac.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Guardar las reuniones y los archivos TXT en Documentos/VozLocal.</string>
+<key>NSHumanReadableCopyright</key><string>Creado por Nicolas Stella</string>
+</dict></plist>
