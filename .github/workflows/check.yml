@@ -4,11 +4,12 @@ permissions:
   contents: read
 jobs:
   check:
-    runs-on: macos-26
+    runs-on: macos-15-intel
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - run: |
           swiftc -swift-version 5 -target arm64-apple-macos15.0 -typecheck Bridge.swift
           swiftc -swift-version 5 -target arm64-apple-macos15.0 -typecheck $(ls *.swift | grep -v Bridge.swift)
+
 

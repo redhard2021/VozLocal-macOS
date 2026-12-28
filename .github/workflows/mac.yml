@@ -1,5 +1,5 @@
 name: VozLocal
-on: [push, workflow_dispatch]
+on: [workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -13,4 +13,5 @@ jobs:
           path: deps
           key: voz-183-universal-04
       - run: bash deps.sh
+
 
