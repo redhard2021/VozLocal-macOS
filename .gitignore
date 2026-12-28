@@ -1,0 +1,9 @@
+deps/
+build*/
+whisper/
+*.app/
+*.dmg
+*.wav
+*.bin
+.DS_Store
+
