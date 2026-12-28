@@ -1,5 +1,5 @@
 name: VozLocal
-on: [workflow_dispatch, push]
+on: [workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -28,3 +28,4 @@ jobs:
             *.sha256
           compression-level: 0
           retention-days: 7
+
