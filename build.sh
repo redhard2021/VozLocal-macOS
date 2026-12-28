@@ -24,6 +24,7 @@ for tool in Bridge whisper-cli; do
 done
 codesign --force --sign - "$app"
 codesign --verify --strict --deep "$app"
+python3 test_bridge.py "$bin/Bridge"
 mkdir -p demo
 cp deps/demo.wav demo/0.wav
 cp deps/demo.wav demo/1.wav
@@ -34,4 +35,5 @@ ln -s /Applications package/Applications
 hdiutil create -volname VozLocal -srcfolder package -ov -format UDZO VozLocal-8.3-macOS.dmg
 hdiutil verify VozLocal-8.3-macOS.dmg
 shasum -a 256 VozLocal-8.3-macOS.dmg > VozLocal-8.3-macOS.sha256
+
 
