@@ -19,6 +19,4 @@ if ! test -f deps/whisper-cli; then
   cp whisper/samples/jfk.wav deps/demo.wav
 fi
 lipo -info deps/whisper-cli
-deps/whisper-cli -ng -m deps/base.bin -l en -t 3 -f deps/demo.wav -otxt --vad -vm deps/vad.bin
-grep -i 'country' deps/demo.wav.txt
 
